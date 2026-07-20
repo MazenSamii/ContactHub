@@ -1,0 +1,31 @@
+:root {
+  --main-color: #7729fd;
+}
+.main-color {
+  color: var(--main-color);
+}
+.main-bg {
+  background-color: #f8fafc;
+}
+.icons-bg {
+  background-color: #7729fd;
+}
+body {
+  background-color: #f8fafc;
+  font-family: Inter, sans-serif;
+}
+body p {
+  color: #9da3ac;
+}
+.family {
+  width: fit-content;
+  font-size: 12px;
+}
+.btnn{
+  transition: 0.3s;
+}
+.btnn:hover {
+    color: white;
+    background-color: var(--main-color);
+    transform: translatey(-3px);
+}
